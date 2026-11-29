@@ -13,7 +13,7 @@
 
 | 日期 | 改動 | 路徑 | PR |
 |---|---|---|---|
-| 2026-11-29 | 新增頁面 | — | — |
+| 2026-11-29 | 新增頁面 | — | [#14](https://github.com/ckw10326/xuanhua-share/pull/14) |
 | 2026-11-26 | 更名為 `xuanhua-share`、網站名稱改為「烜華的知識分享」、新增本工作紀錄 | README.md、WORKLOG.md | 待執行 |
 | 2026-11-26 | 補上 repo 說明與 README 開頭區塊 | README.md | 直接提交 |
 | 2026-11-17 | 新增「火力發電廠接地系統說明」與「工程」分類 | engineering/power-plant-grounding/ | [#12](https://github.com/ckw10326/00---CLaude-work/pull/12) |
